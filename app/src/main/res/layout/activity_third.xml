@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout style="@style/PageContent">
+        <TextView style="@style/Step" android:text="@string/third_step" />
+        <TextView android:id="@+id/greeting" style="@style/Heading" />
+        <TextView style="@style/Body" android:text="@string/color_title" />
+        <TextView style="@style/Label" android:text="@string/color_label" android:labelFor="@id/color_input" />
+        <EditText android:id="@+id/color_input" style="@style/Input"
+            android:importantForAutofill="no" />
+        <Button android:id="@+id/send_color" style="@style/ActionButton" android:text="@string/send_color" />
+    </LinearLayout>
+</ScrollView>

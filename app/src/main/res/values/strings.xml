@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Três Telas</string>
+    <string name="home_title">Olá! Vamos começar?</string>
+    <string name="home_subtitle">Seu nome acompanha você nas próximas telas.</string>
+    <string name="name_label">Seu nome</string>
+    <string name="open_second">Escolher cidade</string>
+    <string name="open_third">Escolher cor favorita</string>
+    <string name="results_title">Suas respostas</string>
+    <string name="city_empty">Cidade ainda não informada</string>
+    <string name="color_empty">Cor ainda não informada</string>
+    <string name="city_response">Cidade: %1$s</string>
+    <string name="color_response">Cor favorita: %1$s</string>
+    <string name="no_color">Nenhuma cor escolhida</string>
+    <string name="greeting">Olá, %1$s!</string>
+    <string name="visitor">visitante</string>
+    <string name="city_title">Qual é a sua cidade?</string>
+    <string name="city_label">Cidade</string>
+    <string name="send_city">Enviar cidade</string>
+    <string name="city_required">Digite uma cidade</string>
+    <string name="color_title">Qual é a sua cor favorita?</string>
+    <string name="color_label">Cor favorita</string>
+    <string name="send_color">Devolver cor</string>
+    <string name="color_required">Digite uma cor</string>
+    <string name="home_step">01 / INÍCIO</string>
+    <string name="second_step">02 / CIDADE</string>
+    <string name="third_step">03 / COR FAVORITA</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout style="@style/PageContent">
+        <TextView style="@style/Step" android:text="@string/second_step" />
+        <TextView android:id="@+id/greeting" style="@style/Heading" />
+        <TextView style="@style/Body" android:text="@string/city_title" />
+        <TextView style="@style/Label" android:text="@string/city_label" android:labelFor="@id/city_input" />
+        <EditText android:id="@+id/city_input" style="@style/Input"
+            android:autofillHints="addressLocality" />
+        <Button android:id="@+id/send_city" style="@style/ActionButton" android:text="@string/send_city" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout style="@style/PageContent">
+        <TextView style="@style/Step" android:text="@string/home_step" />
+        <TextView style="@style/Heading" android:text="@string/home_title" />
+        <TextView style="@style/Body" android:text="@string/home_subtitle" />
+        <TextView style="@style/Label" android:text="@string/name_label" android:labelFor="@id/name_input" />
+        <EditText android:id="@+id/name_input" style="@style/Input"
+            android:inputType="textPersonName" android:autofillHints="personName" />
+        <Button android:id="@+id/open_second" style="@style/ActionButton" android:text="@string/open_second" />
+        <Button android:id="@+id/open_third" style="@style/ActionButton" android:text="@string/open_third" />
+        <TextView style="@style/Label" android:layout_marginTop="28dp" android:text="@string/results_title" />
+        <TextView android:id="@+id/city_response" style="@style/Response" android:text="@string/city_empty" />
+        <TextView android:id="@+id/color_response" style="@style/Response" android:text="@string/color_empty" />
+    </LinearLayout>
+</ScrollView>
